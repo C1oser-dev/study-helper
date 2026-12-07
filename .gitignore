@@ -1,0 +1,17 @@
+﻿# 渚濊禆/浜х墿
+node_modules/
+dist/
+*.zip
+*.crx
+*.pem
+
+# 渚﹀療浜х墿锛堟湰鍦拌皟璇曚笅杞界殑 bundle銆佹姄鍖呫€佹埅鍥撅級
+_recon/
+*.har
+*.pcap
+
+# 绯荤粺
+.DS_Store
+Thumbs.db
+
+# 鏈湴鑷浜х墿
